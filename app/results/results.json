@@ -1,0 +1,23 @@
+{
+  "slope_per_hour": 0.01824178908659361,
+  "slope_per_day": 0.4378029380782466,
+  "intercept": 40.72920758637331,
+  "r2": 0.9608158642121981,
+  "rmse_trend": 0.7656740676845323,
+  "t_fail_hours": 2700.9846556025113,
+  "rul_hours": 541.9846556025113,
+  "rul_days": 22.582693983437974,
+  "temp_above_warn": 59,
+  "temp_above_crit": 0,
+  "temp_above_fail": 0,
+  "vib_above_warn": 0,
+  "vib_above_crit": 0,
+  "start_date": "2026-09-01 00:00:00",
+  "last_date": "2026-11-29 23:00:00",
+  "fail_date": "2026-12-22 12:59:04.760169040",
+  "resid_std": 0.8882195499545308,
+  "temp_last_trend": 79.10201827022433,
+  "n_points": 2160,
+  "window_days": 30,
+  "temp_fail_threshold": 90.0
+}
